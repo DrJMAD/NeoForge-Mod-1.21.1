@@ -46,7 +46,7 @@ authors="${mod_authors}"
 
 # The description text for the mod (multi line!) (#mandatory)
 description='''
-Example mod description.
+Hello, my name is DrJMAD and its pleasure to meet you.
 '''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
