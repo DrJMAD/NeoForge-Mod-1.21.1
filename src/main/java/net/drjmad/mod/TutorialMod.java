@@ -1,6 +1,7 @@
 package net.drjmad.mod;
 
 import com.google.common.eventbus.EventBus;
+import net.drjmad.mod.block.ModBlocks;
 import net.drjmad.mod.item.ModItems;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.CreativeModeTabs;
@@ -34,6 +35,7 @@ public class TutorialMod {
         NeoForge.EVENT_BUS.register(this);
 
         ModItems.register(modEventBus);
+        ModBlocks.register(modEventBus);
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
 
@@ -50,6 +52,10 @@ public class TutorialMod {
         if(event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
             event.accept(ModItems.ITANIUM);
             event.accept(ModItems.RYZEN);
+        }
+
+        if(event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
+            event.accept(ModBlocks.MIKU_BLOCK);
         }
     }
 
