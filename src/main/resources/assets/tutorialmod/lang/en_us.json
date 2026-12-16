@@ -1,6 +1,8 @@
 {
  "item.tutorialmod.itanium": "Itanium",
  "item.tutorialmod.ryzen": "Ryzen",
+ "item.tutorialmod.miku_shard": "Shard of Miku",
 
- "block.tutorialmod.miku_block": "Block of Miku"
+ "block.tutorialmod.miku_block": "Block of Miku",
+ "block.tutorialmod.miku_ore": "Miku Ore"
 }

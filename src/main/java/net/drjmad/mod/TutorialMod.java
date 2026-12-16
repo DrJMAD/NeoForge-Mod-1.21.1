@@ -52,10 +52,12 @@ public class TutorialMod {
         if(event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
             event.accept(ModItems.ITANIUM);
             event.accept(ModItems.RYZEN);
+            event.accept(ModItems.MIKU_SHARD);
         }
 
         if(event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
             event.accept(ModBlocks.MIKU_BLOCK);
+            event.accept(ModBlocks.MIKU_ORE);
         }
     }
 

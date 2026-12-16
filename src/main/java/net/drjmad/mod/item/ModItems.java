@@ -15,6 +15,9 @@ public class ModItems {
     public static final DeferredItem<Item> RYZEN = ITEMS.register("ryzen",
             () -> new Item(new Item.Properties()));
 
+    public static final DeferredItem<Item> MIKU_SHARD = ITEMS.register("miku_shard",
+            () -> new Item(new Item.Properties()));
+
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);
     }
