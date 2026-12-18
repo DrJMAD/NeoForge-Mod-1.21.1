@@ -23,3 +23,7 @@ Additional Resources:
 ==========
 Community Documentation: https://docs.neoforged.net/  
 NeoForged Discord: https://discord.neoforged.net/
+
+Additionally: 
+==========
+This is based of a tutorial by [ModdingByKaupenjoe](https://www.youtube.com/@ModdingByKaupenjoe)
