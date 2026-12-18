@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "tutorialmod:miku_block",
+    "tutorialmod:miku_ore",
+    "tutorialmod:miku_deepslate_ore"
+  ]
+}

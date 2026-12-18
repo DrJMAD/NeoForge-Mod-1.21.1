@@ -58,6 +58,7 @@ public class TutorialMod {
         if(event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
             event.accept(ModBlocks.MIKU_BLOCK);
             event.accept(ModBlocks.MIKU_ORE);
+            event.accept(ModBlocks.MIKU_DEEPSLATE_ORE);
         }
     }
 

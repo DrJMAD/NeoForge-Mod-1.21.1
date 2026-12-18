@@ -4,5 +4,6 @@
  "item.tutorialmod.miku_shard": "Shard of Miku",
 
  "block.tutorialmod.miku_block": "Block of Miku",
- "block.tutorialmod.miku_ore": "Miku Ore"
+ "block.tutorialmod.miku_ore": "Miku Ore",
+ "block.tutorialmod.miku_deepslate_ore": "Deepslate Miku Ore"
 }
